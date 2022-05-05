@@ -1,0 +1,1 @@
+![](https://github.com/ProgOrientadaObjetos-P-AA2022/talle01-jeanpanamito/blob/main/PILARES%20FUNDAMENTALES%20POO.png?raw=true)
